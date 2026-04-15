@@ -11,7 +11,7 @@
 function studentProfile(firstName, homeSchool){
 
 // Function should RETURN a template string similar to this example: My name is Mike and my home school is TC Central.
-    return `My name is ${firstName} and my home school is ${homeSchool}.`
+    return `My name is ${firstName} and my home school is ${homeSchool}.`;
 }
 
 // Call the function and use two arguments -- one for the firstName, the other for the home school
